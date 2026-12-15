@@ -9,26 +9,17 @@
 </script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 gtag('js',new Date());gtag('config','G-5PZRQ1JZ89');</script>
-<style>body{margin:0;background:#f2f1e9;color:#020835;font:18px/1.6 system-ui,sans-serif}
-main{max-width:850px;margin:0 auto;padding:48px 22px}
-small{color:#2d7fc1;font-weight:700}
-h1{font-size:clamp(32px,6vw,55px);line-height:1.1}
-ol{padding:0;list-style:none;counter-reset:steps}
-li{counter-increment:steps;border:2px solid #020835;padding:20px;margin:18px 0;background:white;border-radius:6px;box-shadow:4px 4px #020835}
-li:before{content:counter(steps,decimal-leading-zero)' / ';color:#2d7fc1;font-weight:bold}
-a{display:inline-block;background:#2d7fc1;color:white;border:2px solid #020835;border-radius:6px;padding:14px 24px;text-decoration:none;font-weight:700}
-a:focus-visible{outline:4px solid #be7414;outline-offset:4px}
-footer{font-size:14px;margin-top:25px}
-code{overflow-wrap:anywhere}
-</style>
+<link rel="stylesheet" href="css/guide-layout.css">
 <script src="guide.js" defer>
 </script>
 </head>
-<body>
-<main>
-<small>УЧЕБНЫЙ ЧЕК-ЛИСТ / BACKEND</small>
-<h1>Как начать изучать backend</h1>
-<p>Пройдите шесть шагов. У каждого шага — небольшой результат, который можно показать.</p>
+<body class="guide-page">
+<main class="guide-container">
+<header class="guide-intro">
+  <p class="guide-kicker">GA4 LAB · УЧЕБНЫЙ ЧЕК-ЛИСТ</p>
+  <h1>Как начать<br>изучать <em>backend</em></h1>
+  <p>Шесть практических шагов — от проверки данных до публикации первого сервиса.</p>
+</header>
 <ol>
 <li>
 <b>Язык и данные.</b> Выберите Python или JavaScript. Напишите функцию проверки заявки: обязательные поля, email, направление.</li>
@@ -43,9 +34,13 @@ code{overflow-wrap:anywhere}
 <li>
 <b>Публикация.</b> Сохраните код в Git, разверните сервис и проверьте реальную запись после запроса.</li>
 </ol>
-<p>Хотите продолжить учебный маршрут? Перейдите к форме и выберите Backend.</p>
-<a id="lead-link" href="contacts.html">Перейти к заявке →</a>
-<footer>Материал учебного стенда. В форме используйте только тестовые данные.</footer>
+<section class="guide-next" aria-labelledby="guide-next-title">
+  <div>
+    <h2 id="guide-next-title">Попробуй отправить заявку</h2>
+    <p>Выбери Backend и заполни форму тестовыми данными.</p>
+  </div>
+  <a id="lead-link" class="guide-button" href="contacts.html">Перейти к заявке <span aria-hidden="true">→</span></a>
+</section>
 </main>
 </body>
 </html>
